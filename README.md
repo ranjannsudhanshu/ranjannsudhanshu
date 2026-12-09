@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <a href="https://ranjannsudhanshu.github.io/ranjannsudhanshu/">🌐 Visit my SR CyberLabs portfolio</a>
+  <a href="https://sr-cyber-labs.vercel.app">🌐 Visit my SR CyberLabs portfolio</a>
 </p>
 
 <p align="center">
@@ -27,7 +27,7 @@
 
 ## 🌐 Personal Portfolio
 
-A responsive SR CyberLabs portfolio page is included in [index.html](./index.html). To publish it, enable GitHub Pages for this repository in Settings → Pages and select the main branch with the root folder as the source.
+Visit the live [SR CyberLabs portfolio](https://sr-cyber-labs.vercel.app).
 
 ## 🧭 About Me
 
