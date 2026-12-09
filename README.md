@@ -1,9 +1,10 @@
 # Hi, I'm Sudhanshu Ranjan 👋
 
-🎓 Computer Science Engineering — AI & ML  
+🎓 Computer Science & Engineering — Artificial Intelligence & Machine Learning  
 🔐 Cybersecurity & Network Security Enthusiast  
-🐍 Python Developer | Security Tool Builder  
-🚀 Building projects under **SR CyberLabs**
+💻 Software Developer | Python & Full-Stack Development  
+🐍 Building Secure Applications, Automation & Security Tools  
+🚀 Developing innovative projects under **SR CyberLabs**
 
 ## 🛠️ My Projects
 
@@ -14,9 +15,12 @@
 ## 🎯 Areas of Interest
 
 - Cybersecurity & Network Security
-- Ethical Hacking and Security Awareness
+- Ethical Hacking, Vulnerability Assessment & Security Awareness
+- Software Development & Secure Application Development
 - Python Programming & Automation
+- Full-Stack Web Development
 - Artificial Intelligence & Machine Learning
+- Network Administration & Security Monitoring
 
 ## 📫 Connect With Me
 
