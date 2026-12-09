@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">SR CyberLabs</title>
+  <desc id="desc">Cybersecurity and software development banner for Sudhanshu Ranjan.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#071426"/>
+      <stop offset="1" stop-color="#101b36"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#818cf8"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#8ab4d8" stroke-opacity=".10" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="320" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="24" fill="url(#grid)"/>
+  <g fill="none" stroke="url(#accent)" stroke-width="2" opacity=".55">
+    <path d="M790 70h90l28 28h85m-203 42h55l24-24h100m-170 92h110l24-24h100"/>
+    <path d="M910 45v30m95 22v35m-115 70v-32"/>
+    <circle cx="790" cy="70" r="5" fill="#22d3ee"/><circle cx="1083" cy="98" r="5" fill="#818cf8"/>
+    <circle cx="1030" cy="140" r="5" fill="#22d3ee"/><circle cx="1095" cy="184" r="5" fill="#818cf8"/>
+  </g>
+  <g transform="translate(920 88)" fill="none" stroke="url(#accent)" stroke-width="5" stroke-linejoin="round">
+    <path d="M70 0 130 22v49c0 43-25 72-60 91C35 143 10 114 10 71V22Z" opacity=".9"/>
+    <path d="m43 77 19 19 39-43" stroke-linecap="round" stroke-width="7"/>
+  </g>
+  <text x="72" y="122" fill="#f8fafc" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="700">SR CYBERLABS</text>
+  <rect x="74" y="148" width="280" height="4" rx="2" fill="url(#accent)"/>
+  <text x="74" y="194" fill="#cbd5e1" font-family="Arial, Helvetica, sans-serif" font-size="25">Sudhanshu Ranjan</text>
+  <text x="74" y="238" fill="#94a3b8" font-family="Arial, Helvetica, sans-serif" font-size="20">Cybersecurity  •  Network Security  •  Software Development</text>
+</svg>
