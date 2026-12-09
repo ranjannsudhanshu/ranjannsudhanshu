@@ -34,12 +34,14 @@ I build cybersecurity tools and software applications, with an interest in secur
 - Web Application Development
 - Artificial Intelligence & Machine Learning
 
-## 🤝 Connect
+## 🤝 Connect With Me
 
-- **GitHub:** [@ranjannsudhanshu](https://github.com/ranjannsudhanshu)
-- **LinkedIn:** [Sudhanshu Ranjan](https://www.linkedin.com/in/ranjansudhanshuu/)
-- **Instagram:** [@ranjannsudhanshuu](https://www.instagram.com/ranjansudhanshuu/)
-- **X:** [@Silentkiller_SR](https://x.com/Silentkiller_SR)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ranjannsudhanshu)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ranjansudhanshuu/)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/ranjannsudhanshuu/)
+[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/share/1EreuutELt/)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Silentkiller_SR)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ranjansudhanshu734@gmail.com)
 
 ---
 
