@@ -21,6 +21,10 @@
 
 ---
 
+## 🌐 Personal Portfolio
+
+A responsive SR CyberLabs portfolio page is included in [index.html](./index.html). To publish it, enable GitHub Pages for this repository in Settings → Pages and select the main branch with the root folder as the source.
+
 ## 🧭 About Me
 
 - 🔐 Interested in **Cybersecurity, Network Security, and Security Fundamentals**
