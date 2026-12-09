@@ -61,7 +61,7 @@ Visit the live [SR CyberLabs portfolio](https://sr-cyber-labs.vercel.app).
 | Project | What it does |
 |---|---|
 | [**Viksit_Healthcare**](https://github.com/ranjannsudhanshu/Viksit_Healthcare) | Healthcare management application development build. Experimental project; not intended for real patient data or production use. |
-| [**SUDHA**](https://github.com/ranjannsudhanshu/SUDHA) | MERN-based portfolio website project. |
+| [**SR CyberLabs**](https://github.com/ranjannsudhanshu/SR-CyberLabs) | Full-stack personal portfolio with a React frontend, Express API, and admin dashboard. |
 
 ## 📚 Learning & Adaptation
 
