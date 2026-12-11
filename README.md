@@ -63,9 +63,9 @@ Visit the live [SR CyberLabs portfolio](https://sr-cyber-labs.vercel.app).
 | [**Viksit_Healthcare**](https://github.com/ranjannsudhanshu/Viksit_Healthcare) | Healthcare management application development build. Experimental project; not intended for real patient data or production use. |
 | [**SR CyberLabs**](https://github.com/ranjannsudhanshu/SR-CyberLabs) | Full-stack personal portfolio with a React frontend, Express API, and admin dashboard. |
 
-## 📚 Learning & Adaptation
+## 📚 Learning Platform Project
 
-- [**edu_star**](https://github.com/ranjannsudhanshu/edu_star) — Existing education-platform codebase being studied and adapted into **SR Learning Hub**. Original source attribution and applicable license terms will be respected.
+- [**SR-Learning-Hub**](https://github.com/ranjannsudhanshu/SR-Learning-Hub) — A web-based learning platform built with **Node.js, Express, EJS, and MongoDB**. Includes student registration and login, organized video lessons, PDF learning materials, student enquiries, and dedicated Admin/Super Admin management.
 
 ## 📊 GitHub Statistics
 
