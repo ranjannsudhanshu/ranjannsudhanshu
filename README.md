@@ -1,6 +1,6 @@
 <!-- SR CYBERLABS PROFILE README -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ranjannsudhanshu/ranjannsudhanshu/main/assets/sr-cyberlabs-banner.svg" alt="SR CyberLabs — Cybersecurity, Network Security and Software Development" width="100%" />
+  <img src="./assets/sr-cyberlabs-banner.svg" alt="SR CyberLabs — Cybersecurity, Network Security and Software Development" width="100%" />
 </p>
 
 <p align="center">
